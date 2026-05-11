@@ -1,0 +1,6 @@
+{
+  "name": "EtherHand: Interactive 3D Particle Universe",
+  "description": "A gesture-controlled 3D particle system using Three.js and MediaPipe. Control cosmic particles with your hand movements and tension.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
